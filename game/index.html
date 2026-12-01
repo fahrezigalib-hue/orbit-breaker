@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORBIT BREAKER — arcade</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #04050e;
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Segoe UI", system-ui, sans-serif;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    display: block;
+    width: 960px;
+    height: 540px;
+    background: #04050e;
+    cursor: crosshair;
+    border: 1px solid #1e293b;
+    border-radius: 8px;
+  }
+  #hint {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 10px;
+    letter-spacing: 0.04em;
+  }
+  #hint b { color: #e2e8f0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <div id="hint"><b>ORBIT BREAKER</b> &nbsp;·&nbsp; mouse to aim, click / space to fire, P pause, R restart</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
